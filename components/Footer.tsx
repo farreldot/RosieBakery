@@ -27,7 +27,7 @@ export default function Footer() {
                     <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
                         <span>&copy; {year} Rosie Bakery. All rights reserved.</span>
                         <span aria-hidden="true">&bull;</span>
-                        <span>Kelompok 37</span>
+                        <span>Kelompok 9</span>
                     </div>
                     <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
                         {MEMBERS.map((member, i) => (
